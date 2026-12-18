@@ -31,13 +31,15 @@ End-to-end product as founder/builder:
 
 - Product positioning, UX flows, and community launch
 - Web app + invite experience at [waniconnect.com](https://waniconnect.com)
+- Android app on [Google Play](https://play.google.com/store/apps/details?id=com.waniconnect.app)
 - Matching, interests, shortlist, and mutual-chat model
 - Parent/candidate role model and verified-profile checks
 - Brand, landing, and community presence ([Instagram](https://www.instagram.com/wani_connect/))
 
 ## Live product
 
-**https://waniconnect.com**
+- **Web:** https://waniconnect.com
+- **Android (Play Store):** https://play.google.com/store/apps/details?id=com.waniconnect.app
 
 ---
 
