@@ -1,6 +1,6 @@
 # Wani Connect (वाणी Connect)
 
-**[waniconnect.com](https://waniconnect.com)** — Ladshakhiya Wani matrimony, built for equal visibility and family-ready matching.
+**[waniconnect.com](https://waniconnect.com)** — Wani matrimony, built for equal visibility and family-ready matching.
 
 > **Note:** The production codebase is private. This repo is a public product showcase.
 
@@ -8,7 +8,7 @@
 
 ## What it is
 
-Wani Connect is a community matrimony platform for the Ladshakhiya Wani community. It is designed around fairness and family involvement — not pay-to-rank discovery.
+Wani Connect is a community matrimony platform for the Wani community. It is designed around fairness and family involvement — not pay-to-rank discovery.
 
 | Elsewhere | On Wani Connect |
 |---|---|
